@@ -2,7 +2,7 @@ pipeline {
     agent any
 
     environment {
-        IMAGE_NAME = 'monuser/studentmang-app'
+        IMAGE_NAME = 'TON_DOCKERHUB/studentmang-app'
     }
 
     stages {
@@ -17,7 +17,7 @@ pipeline {
         stage('Recuperation du projet') {
             steps {
                 git branch: 'main',
-                    url: 'https://github.com/monusergithub/DevOps-AppGestionDesProjets.git'
+                    url: 'https://github.com/TON_GITHUB/DevOps-AppGestionDesProjets.git'
             }
         }
 
