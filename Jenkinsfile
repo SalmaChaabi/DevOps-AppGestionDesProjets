@@ -8,24 +8,7 @@ pipeline {
     stages {
         stage('Tool install') {
             steps {
-                sh 'java -version'
-                sh 'mvn -version'
                 sh 'docker --version'
-            }
-        }
-
-        stage('Recuperation du projet') {
-            steps {
-                git branch: 'main',
-                    url: 'https://github.com/SalmaChaabi/DevOps-AppGestionDesProjets.git'
-            }
-        }
-
-        stage('Generation du livrable') {
-            steps {
-                dir('backend') {
-                    sh 'mvn clean package -DskipTests'
-                }
             }
         }
 
